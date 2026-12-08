@@ -219,15 +219,15 @@ button { font: inherit; }
   background-image: url("assets/img/hero-panel.webp");
   background-size: cover;
   background-position: 58% 45%;
-  opacity: 0.9;
+  opacity: 1;
 }
 .hero-scene::after {
   content: "";
   position: absolute;
   inset: 0;
   background:
-    linear-gradient(90deg, rgba(9, 6, 17, 0.96) 0%, rgba(11, 7, 20, 0.86) 30%, rgba(12, 8, 22, 0.42) 62%, rgba(12, 8, 22, 0.12) 100%),
-    linear-gradient(180deg, rgba(9, 6, 17, 0.35), transparent 30%, transparent 70%, rgba(9, 6, 17, 0.55));
+    linear-gradient(90deg, rgba(9, 6, 17, 0.82) 0%, rgba(11, 7, 20, 0.68) 30%, rgba(12, 8, 22, 0.30) 62%, rgba(12, 8, 22, 0.08) 100%),
+    linear-gradient(180deg, rgba(9, 6, 17, 0.24), transparent 30%, transparent 70%, rgba(9, 6, 17, 0.38));
 }
 
 /* Inner hairline frame */
@@ -823,15 +823,19 @@ button { font: inherit; }
   .hero-copy {
     width: 100%;
     padding: 34px 26px;
-    align-items: flex-start;
+    align-items: center;
     justify-content: center;
   }
-  .hero-title { font-size: clamp(4.2rem, 18vw, 5.6rem); }
+  .hero-title {
+    width: 100%;
+    text-align: center;
+    font-size: clamp(4.2rem, 18vw, 5.6rem);
+  }
   .btn-play { margin-top: 34px; width: min(280px, 82%); }
   .hero-scene::after {
     background:
-      linear-gradient(90deg, rgba(9, 6, 17, 0.94) 0%, rgba(11, 7, 20, 0.7) 55%, rgba(12, 8, 22, 0.4) 100%),
-      linear-gradient(180deg, rgba(9, 6, 17, 0.3), transparent 40%, rgba(9, 6, 17, 0.75));
+      linear-gradient(90deg, rgba(9, 6, 17, 0.78) 0%, rgba(11, 7, 20, 0.56) 55%, rgba(12, 8, 22, 0.28) 100%),
+      linear-gradient(180deg, rgba(9, 6, 17, 0.2), transparent 40%, rgba(9, 6, 17, 0.42));
   }
 
   .section-title { letter-spacing: 0.2em; }
