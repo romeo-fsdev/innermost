@@ -211,7 +211,7 @@ button { font: inherit; }
     inset 0 0 120px rgba(60, 30, 96, 0.55);
 }
 
-/* Faint dreamscape + vignette */
+/* Faint backdrop + vignette */
 .hero-scene {
   position: absolute;
   inset: 0;
@@ -579,6 +579,13 @@ button { font: inherit; }
   line-height: 1.5;
   color: var(--lav-bright);
 }
+.prose .floor-heading {
+  padding-left: 18px;
+  border-left: 2px solid currentColor;
+}
+.prose .floor-heading--doubt  { color: #c6cfdc; }
+.prose .floor-heading--regret { color: #a8bae4; }
+.prose .floor-heading--fear   { color: #dfa99d; }
 .prose strong { color: #eadfff; font-weight: 600; }
 
 .lore-panel {
@@ -694,6 +701,20 @@ button { font: inherit; }
   color: var(--lav);
 }
 .char-desc { margin: 0; font-size: 0.96rem; color: var(--muted); line-height: 1.65; }
+
+/* Floor accents, following the game's visual direction */
+.char-card--doubt  { --accent: #b7c1cf; --accent-soft: rgba(183, 193, 207, 0.42); }
+.char-card--regret { --accent: #a8bae4; --accent-soft: rgba(168, 186, 228, 0.44); }
+.char-card--fear   { --accent: #dfa99d; --accent-soft: rgba(223, 169, 157, 0.42); }
+.char-card--doubt  .char-art { background: radial-gradient(70% 60% at 50% 78%, rgba(170, 180, 194, 0.2), transparent 70%); }
+.char-card--regret .char-art { background: radial-gradient(70% 60% at 50% 78%, rgba(95, 130, 200, 0.24), transparent 70%); }
+.char-card--fear   .char-art { background: radial-gradient(70% 60% at 50% 78%, rgba(190, 110, 95, 0.22), transparent 70%); }
+.char-card--doubt  .char-role,
+.char-card--regret .char-role,
+.char-card--fear   .char-role { color: var(--accent); }
+.char-card--doubt:hover  { border-color: var(--accent-soft); }
+.char-card--regret:hover { border-color: var(--accent-soft); }
+.char-card--fear:hover   { border-color: var(--accent-soft); }
 
 /* Credits */
 .credits {

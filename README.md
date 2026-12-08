@@ -1,7 +1,9 @@
 # Innermost — website
 
-The official site for **Innermost**, a hand-crafted, story-driven 2D game about
-descending into Someone Else's dreamscape and facing the Inner Demons that guard it.
+The official site for **Innermost**, a hand-crafted 2D psychological adventure.
+Moony follows a mysterious message into a three-floor building whose locked
+ghosts speak, think, and know exactly what to say. To reach the exit, she must face
+**Doubt**, **Regret** and **Fear** — and keep walking.
 
 Built with plain HTML, CSS and a little vanilla JavaScript — no build step, no
 dependencies. Art, icons and the Sistina typeface are pulled from the game's UI kit.
@@ -10,9 +12,9 @@ dependencies. Art, icons and the Sistina typeface are pulled from the game's UI 
 
 | Page | What's there |
 | --- | --- |
-| `index.html` | Landing hero + Screenshots |
-| `story.html` | The story and the dream |
-| `characters.html` | Moony, the Inner Demons and the door |
+| `index.html` | Landing hero + first-floor screenshot |
+| `story.html` | The message, the building and the three floors |
+| `characters.html` | Moony, the three ghosts, and the doors they guard |
 | `credits.html` | Credits and font attribution |
 
 ## Run locally
@@ -44,6 +46,9 @@ website/innermost/
 
 ## Notes
 
+- Story and character copy follow the game's narrative design: three floors,
+  three ghosts (**Doubt**, **Regret**, **Fear**) guarding the locked doors, and Moony's internal
+  journey toward the exit.
 - The hero wordmark recreates the concept's **I · nnermos · T** cartouche: the
   flanking capitals come from the Sistina face, joined by the game's
   `ornamental.png` filigree.
