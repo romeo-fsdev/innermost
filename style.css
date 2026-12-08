@@ -709,6 +709,8 @@ button { font: inherit; }
 .char-card--doubt  .char-art { background: radial-gradient(70% 60% at 50% 78%, rgba(170, 180, 194, 0.2), transparent 70%); }
 .char-card--regret .char-art { background: radial-gradient(70% 60% at 50% 78%, rgba(95, 130, 200, 0.24), transparent 70%); }
 .char-card--fear   .char-art { background: radial-gradient(70% 60% at 50% 78%, rgba(190, 110, 95, 0.22), transparent 70%); }
+.char-card--regret .char-art img { filter: hue-rotate(250deg) saturate(1.3) drop-shadow(0 12px 24px rgba(0, 0, 0, 0.5)) drop-shadow(0 0 24px rgba(95, 130, 200, 0.38)); }
+.char-card--fear   .char-art img { filter: sepia(1) saturate(4) hue-rotate(320deg) drop-shadow(0 12px 24px rgba(0, 0, 0, 0.5)) drop-shadow(0 0 24px rgba(190, 85, 75, 0.38)); }
 .char-card--doubt  .char-role,
 .char-card--regret .char-role,
 .char-card--fear   .char-role { color: var(--accent); }
