@@ -15,9 +15,9 @@
 
 /* ---------- Tokens ---------- */
 :root {
-  --bg:          #11101C;
-  --bg-deep:     #070511;
-  --panel:       #11101C;
+  --bg:          #151320;
+  --bg-deep:     #080611;
+  --panel:       #0d091a;
   --panel-2:     #150e24;
   --ink:         #ece6f6;
   --text:        #d9d1e8;
@@ -57,6 +57,20 @@ body {
   overflow-x: hidden;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
+}
+
+/* Layered midnight ambiance restored from the mvp website design */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -2;
+  background:
+    radial-gradient(1200px 700px at 78% -8%, rgba(112, 58, 168, 0.28), transparent 62%),
+    radial-gradient(900px 620px at 6% 12%, rgba(74, 40, 116, 0.24), transparent 60%),
+    radial-gradient(1000px 800px at 50% 118%, rgba(84, 44, 128, 0.20), transparent 62%),
+    linear-gradient(180deg, #17111f 0%, var(--bg) 42%, #0c0914 100%);
+  pointer-events: none;
 }
 
 /* Faint grain */
@@ -101,7 +115,7 @@ button { font: inherit; }
   top: 0;
   z-index: 50;
   background: #070511;
-  border-bottom: 1px solid rgba(203, 137, 253, 0.28);
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.48), 0 3px 16px rgba(121, 82, 151, 0.18);
 }
 
 .header-inner {
@@ -263,7 +277,7 @@ button { font: inherit; }
   aspect-ratio: 534 / 118;
   margin-top: clamp(40px, 8vw, 112px);
   font-family: var(--font-display);
-  font-size: clamp(0.85rem, 1.4vw, 1.15rem);
+  font-size: clamp(1rem, 1.7vw, 1.35rem);
   --btn-track: 0.26em;
   letter-spacing: var(--btn-track);
   text-transform: uppercase;
