@@ -15,15 +15,16 @@
 
 /* ---------- Tokens ---------- */
 :root {
-  --bg:          #12101d;
-  --bg-deep:     #080611;
-  --panel:       #0d091a;
+  --bg:          #11101C;
+  --bg-deep:     #070511;
+  --panel:       #11101C;
   --panel-2:     #150e24;
   --ink:         #ece6f6;
   --text:        #d9d1e8;
   --muted:       #a99abd;
   --lav:         #ad90d1;
   --lav-bright:  #cdb0f3;
+  --font-gradient: linear-gradient(180deg, #CB89FD 0%, #795297 100%);
   --violet:      #8b3fd5;
   --violet-deep: #461b76;
   --plum:        #574068;
@@ -58,19 +59,6 @@ body {
   text-rendering: optimizeLegibility;
 }
 
-/* Layered midnight ambiance */
-body::before {
-  content: "";
-  position: fixed;
-  inset: 0;
-  z-index: -2;
-  background:
-    radial-gradient(1200px 700px at 78% -8%, rgba(112, 58, 168, 0.28), transparent 62%),
-    radial-gradient(900px 620px at 6% 12%, rgba(74, 40, 116, 0.24), transparent 60%),
-    radial-gradient(1000px 800px at 50% 118%, rgba(84, 44, 128, 0.20), transparent 62%),
-    linear-gradient(180deg, #17111f 0%, var(--bg) 42%, #0c0914 100%);
-  pointer-events: none;
-}
 /* Faint grain */
 body::after {
   content: "";
@@ -112,10 +100,8 @@ button { font: inherit; }
   position: sticky;
   top: 0;
   z-index: 50;
-  background: linear-gradient(180deg, rgba(11, 8, 20, 0.92), rgba(11, 8, 20, 0.62) 70%, rgba(11, 8, 20, 0));
-  -webkit-backdrop-filter: blur(10px);
-  backdrop-filter: blur(10px);
-  border-bottom: 1px solid rgba(173, 144, 209, 0.08);
+  background: #070511;
+  border-bottom: 1px solid rgba(203, 137, 253, 0.28);
 }
 
 .header-inner {
@@ -132,13 +118,12 @@ button { font: inherit; }
   text-decoration: none;
   color: var(--ink);
 }
-.brand .wordmark {
-  font-size: clamp(1.65rem, 2.4vw, 2.05rem);
+.brand-logo {
+  width: clamp(126px, 13vw, 172px);
+  height: auto;
   transition: filter 0.4s var(--ease);
 }
-.brand:hover .wordmark { filter: brightness(1.14); }
-.wordmark--brand .wordmark__cap { filter: drop-shadow(0 1px 8px rgba(150, 90, 220, 0.3)); }
-.wordmark--brand .wordmark__orn { filter: none; }
+.brand:hover .brand-logo { filter: brightness(1.14); }
 
 .nav {
   display: flex;
@@ -152,10 +137,13 @@ button { font: inherit; }
   font-size: clamp(0.82rem, 1.15vw, 0.98rem);
   letter-spacing: 0.2em;
   text-transform: uppercase;
-  color: var(--lav);
+  background: var(--font-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
   text-decoration: none;
   padding: 6px 0;
-  transition: color 0.3s var(--ease);
+  transition: filter 0.3s var(--ease);
 }
 .nav a::after {
   content: "";
@@ -169,7 +157,7 @@ button { font: inherit; }
   transition: width 0.35s var(--ease);
 }
 .nav a:hover,
-.nav a:focus-visible { color: #efe4ff; }
+.nav a:focus-visible { filter: brightness(1.3); }
 .nav a:hover::after,
 .nav a:focus-visible::after { width: 100%; }
 
@@ -202,7 +190,7 @@ button { font: inherit; }
   isolation: isolate;
   overflow: hidden;
   min-height: clamp(360px, 41vw, 486px);
-  border: 1px solid #5d3c6b;
+  border: 0;
   border-radius: 6px;
   background: var(--panel);
   box-shadow:
@@ -216,7 +204,7 @@ button { font: inherit; }
   position: absolute;
   inset: 0;
   z-index: 0;
-  background-image: url("assets/img/hero-panel.webp");
+  background-image: url("assets/img/background.png");
   background-size: cover;
   background-position: 58% 45%;
   opacity: 1;
@@ -225,18 +213,15 @@ button { font: inherit; }
   content: "";
   position: absolute;
   inset: 0;
-  background:
-    linear-gradient(90deg, rgba(9, 6, 17, 0.82) 0%, rgba(11, 7, 20, 0.68) 30%, rgba(12, 8, 22, 0.30) 62%, rgba(12, 8, 22, 0.08) 100%),
-    linear-gradient(180deg, rgba(9, 6, 17, 0.24), transparent 30%, transparent 70%, rgba(9, 6, 17, 0.38));
+  background: linear-gradient(90deg, rgba(7, 5, 17, 0.18), transparent 68%);
 }
 
-/* Inner hairline frame */
+/* Ornamental frame asset */
 .hero-panel::before {
   content: "";
   position: absolute;
-  inset: 10px;
-  border: 1px solid rgba(197, 160, 240, 0.14);
-  border-radius: 3px;
+  inset: 0;
+  background: url("assets/img/frame.png") center / 101% 101% no-repeat;
   z-index: 4;
   pointer-events: none;
 }
@@ -252,65 +237,18 @@ button { font: inherit; }
   align-items: flex-start;
 }
 
-/* =========================================================
-   HERO WORDMARK — I · nnermos · T cartouche
-   ========================================================= */
+/* Supplied InnermosT logo */
 .hero-title {
-  margin: 0;
-  font-family: var(--font-display);
-  font-weight: 400;
-  font-size: clamp(4.5rem, 10.4vw, 9.4rem);
-  line-height: 1;
-  letter-spacing: 0;
-  color: transparent;
-}
-.wordmark {
-  display: inline-flex;
-  align-items: center;
-  white-space: nowrap;
-  --wm-grad: linear-gradient(176deg, #ddc4fa 2%, #c39ceb 30%, #a67fd0 58%, #8661ab 84%, #6d4b8c 100%);
-}
-.wordmark__cap {
-  display: block;
-  font-size: 1em;
-  line-height: 1;
-  background: var(--wm-grad);
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
-  filter: drop-shadow(0 2px 16px rgba(150, 90, 220, 0.38)) drop-shadow(0 0 40px rgba(120, 60, 190, 0.24));
-}
-.wordmark__body {
-  position: relative;
-  top: 0.035em;
-  width: 1.72em;
-  margin-inline: 0.02em;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-}
-.wordmark__orn {
-  display: block;
   width: 100%;
-  height: 0.138em;
-  background: #c5a3ec;
-  -webkit-mask: url("assets/img/ornamental.png") center / 100% 100% no-repeat;
-  mask: url("assets/img/ornamental.png") center / 100% 100% no-repeat;
-  filter: drop-shadow(0 0 6px rgba(160, 110, 220, 0.5));
+  margin: 0;
+  font-size: 0;
+  line-height: 0;
 }
-.wordmark__orn--top { opacity: 1; }
-.wordmark__orn--bottom { opacity: 0.85; transform: scaleY(-1); }
-.wordmark__word {
+.hero-logo {
   display: block;
-  font-size: 0.4em;
-  line-height: 1;
-  letter-spacing: 0;
-  padding-block: 0.04em;
-  background: linear-gradient(180deg, #e4cefb, #bc96e0 55%, #8f6db4);
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
+  width: clamp(240px, 26vw, 372px);
+  max-width: 100%;
+  height: auto;
 }
 
 /* =========================================================
@@ -390,15 +328,15 @@ button { font: inherit; }
   font-family: var(--font-display);
   font-weight: 400;
   text-transform: uppercase;
-  letter-spacing: 0.28em;
+  letter-spacing: 0.2em;
   font-size: clamp(1.55rem, 3.1vw, 2.4rem);
 }
 .section-title__text {
-  background: linear-gradient(180deg, #e6d6fb, #c09ae9 55%, #9473ba);
+  background: var(--font-gradient);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
-  padding-left: 0.1em;
+  padding-left: 0.05em;
 }
 .orn {
   width: clamp(80px, 15vw, 190px);
@@ -530,10 +468,10 @@ button { font: inherit; }
   font-family: var(--font-display);
   font-weight: 400;
   text-transform: uppercase;
-  letter-spacing: 0.06em;
+  letter-spacing: 0.035em;
   font-size: clamp(2.4rem, 6vw, 4.4rem);
   line-height: 1;
-  background: linear-gradient(178deg, #f0e6ff, #cfb2f5 45%, #9a76c1);
+  background: var(--font-gradient);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
@@ -688,7 +626,7 @@ button { font: inherit; }
   font-family: var(--font-display);
   font-weight: 400;
   text-transform: uppercase;
-  letter-spacing: 0.14em;
+  letter-spacing: 0.1em;
   font-size: 1.15rem;
   color: #ecdffb;
 }
@@ -831,13 +769,11 @@ button { font: inherit; }
   .hero-title {
     width: 100%;
     text-align: center;
-    font-size: clamp(4.2rem, 18vw, 5.6rem);
   }
-  .btn-play { margin-top: 34px; width: min(280px, 82%); }
+  .hero-logo { width: min(260px, 100%); margin-inline: auto; }
+  .btn-play { margin-top: 34px; width: min(260px, 100%); }
   .hero-scene::after {
-    background:
-      linear-gradient(90deg, rgba(9, 6, 17, 0.78) 0%, rgba(11, 7, 20, 0.56) 55%, rgba(12, 8, 22, 0.28) 100%),
-      linear-gradient(180deg, rgba(9, 6, 17, 0.2), transparent 40%, rgba(9, 6, 17, 0.42));
+    background: linear-gradient(90deg, rgba(7, 5, 17, 0.14), transparent 72%);
   }
 
   .section-title { letter-spacing: 0.2em; }
