@@ -280,11 +280,11 @@ button { font: inherit; }
   aspect-ratio: 534 / 118;
   margin-top: clamp(34px, 5vw, 72px);
   font-family: var(--font-display);
-  font-size: clamp(1.25rem, 2vw, 1.6rem);
+  font-size: clamp(1.4rem, 2.3vw, 1.8rem);
   --btn-track: 0.26em;
   letter-spacing: var(--btn-track);
   text-transform: uppercase;
-  color: #f4ebff;
+  color: #A771D3;
   text-decoration: none;
   isolation: isolate;
   transition: transform 0.35s var(--ease), filter 0.35s var(--ease);
@@ -314,6 +314,7 @@ button { font: inherit; }
   position: relative;
   z-index: 1;
   line-height: 1;
+  transition: color 0.3s var(--ease);
   /* letter-spacing adds a trailing gap; cancel it so the word is optically centred */
   padding-left: var(--btn-track);
   transform: translateY(0.04em);
@@ -327,6 +328,8 @@ button { font: inherit; }
 .btn-play:focus-visible::before { opacity: 0; }
 .btn-play:hover::after,
 .btn-play:focus-visible::after { opacity: 1; }
+.btn-play:hover .btn-play__label,
+.btn-play:focus-visible .btn-play__label { color: #CB89FD; }
 .btn-play:focus-visible {
   outline: 2px solid var(--lav-bright);
   outline-offset: 8px;
