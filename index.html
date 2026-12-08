@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <script>document.documentElement.classList.add("js");</script>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Innermost — A Dreamscape RPG</title>
+  <meta name="description" content="As the Overseer of Innermost, purge the Inner Demons from Someone Else's dreamscape. A hand-crafted, story-driven RPG." />
+  <meta name="theme-color" content="#0d0b16" />
+
+  <meta property="og:title" content="Innermost — A Dreamscape RPG" />
+  <meta property="og:description" content="Purge the Inner Demons from Someone Else's dreamscape." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/img/screenshot.webp" />
+
+  <link rel="icon" href="assets/img/game-icon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="assets/img/game-icon.png" />
+  <link rel="preload" href="assets/fonts/sistina.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" aria-label="Innermost home">
+        <span class="wordmark wordmark--brand" aria-hidden="true">
+          <span class="wordmark__cap wordmark__cap--i">I</span>
+          <span class="wordmark__body">
+            <span class="wordmark__orn wordmark__orn--top"></span>
+            <span class="wordmark__word">nnermos</span>
+            <span class="wordmark__orn wordmark__orn--bottom"></span>
+          </span>
+          <span class="wordmark__cap wordmark__cap--t">T</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav" id="primary-nav" aria-label="Primary">
+        <a href="story.html">Story</a>
+        <a href="characters.html">Characters</a>
+        <a href="credits.html">Credits</a>
+        <a href="index.html#screenshots">Screenshots</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ===================== HERO ===================== -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap">
+        <div class="hero-panel" data-reveal>
+          <div class="hero-scene" aria-hidden="true"></div>
+
+          <div class="hero-copy">
+            <h1 class="hero-title" id="hero-title" aria-label="Innermost">
+              <span class="wordmark" aria-hidden="true">
+                <span class="wordmark__cap wordmark__cap--i">I</span>
+                <span class="wordmark__body">
+                  <span class="wordmark__orn wordmark__orn--top"></span>
+                  <span class="wordmark__word">nnermos</span>
+                  <span class="wordmark__orn wordmark__orn--bottom"></span>
+                </span>
+                <span class="wordmark__cap wordmark__cap--t">T</span>
+              </span>
+            </h1>
+            <!-- Replace with your live itch.io page before publishing. -->
+            <a class="btn-play" href="https://romeo-fsdev.itch.io/innermost" target="_blank" rel="noopener">
+              <span class="btn-play__label">Play Now</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== SCREENSHOTS ===================== -->
+    <section class="screenshots" id="screenshots" aria-labelledby="screenshots-title">
+      <div class="wrap">
+        <h2 class="section-title" id="screenshots-title" data-reveal>
+          <span class="orn" aria-hidden="true"></span>
+          <span class="section-title__text">Screenshots</span>
+          <span class="orn orn--flip" aria-hidden="true"></span>
+        </h2>
+
+        <figure class="shot-frame" data-reveal>
+          <div class="shot-frame__corners" aria-hidden="true"></div>
+          <img src="assets/img/screenshot.webp" width="1280" height="720"
+               alt="Gameplay screenshot: the dreamscape of Someone Else, lit in deep purples with drifting light." loading="lazy" />
+          <figcaption class="shot-caption">A glance into Someone Else's dreamscape.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p class="footer-line">&copy; <span data-year>2026</span> Innermost. All rights reserved.</p>
+      <p class="footer-credit">Font: Sistina LT via <a href="https://www.onlinewebfonts.com" target="_blank" rel="noopener">OnlineWebFonts</a>, licensed CC BY 3.0.</p>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
