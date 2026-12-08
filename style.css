@@ -491,8 +491,6 @@ button { font: inherit; }
   color: transparent;
   filter: drop-shadow(0 0 26px rgba(150, 90, 220, 0.3));
 }
-.page-kicker--stacked span { display: block; }
-.page-kicker--stacked span:first-child { font-size: 0.78em; line-height: 1; margin-bottom: 0.22em; }
 .page-sub {
   max-width: 62ch;
   margin: 22px auto 0;
@@ -747,6 +745,7 @@ button { font: inherit; }
 
 @media (max-width: 720px) {
   body { font-size: 17px; }
+  .page-title { font-size: clamp(1.7rem, 7vw, 3rem); }
 
   .nav-toggle { display: block; }
   .nav {
