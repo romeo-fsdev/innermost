@@ -375,11 +375,18 @@ button { font: inherit; }
   scroll-margin-top: 92px;
 }
 
+.shots-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(16px, 2.4vw, 28px);
+  width: min(1120px, 100%);
+  margin: clamp(30px, 5vw, 56px) auto 0;
+}
+
 .shot-frame {
   position: relative;
-  width: min(880px, 100%);
-  margin: clamp(30px, 5vw, 56px) auto 0;
-  padding: clamp(9px, 1.2vw, 14px);
+  margin: 0;
+  padding: clamp(8px, 1vw, 12px);
   border: 1px solid var(--border);
   border-radius: 5px;
   background: linear-gradient(180deg, #1a1029, #0c0816);
@@ -752,6 +759,7 @@ button { font: inherit; }
 @media (max-width: 720px) {
   body { font-size: 17px; }
   .page-title { font-size: clamp(1.7rem, 7vw, 3rem); }
+  .shots-grid { grid-template-columns: 1fr; }
 
   .nav-toggle { display: block; }
   .nav {

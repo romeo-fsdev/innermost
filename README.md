@@ -12,7 +12,7 @@ dependencies. Art, icons and the Sistina typeface are pulled from the game's UI 
 
 | Page | What's there |
 | --- | --- |
-| `index.html` | Landing hero + first-floor screenshot |
+| `index.html` | Landing hero + screenshots |
 | `story.html` | The message, the building and the three floors |
 | `characters.html` | Moony, the three ghosts, and the doors they guard |
 | `credits.html` | Credits and font attribution |
@@ -32,7 +32,7 @@ python3 -m http.server 8087
 ## Structure
 
 ```
-website/innermost/
+innermost/
 ├── index.html
 ├── story.html
 ├── characters.html
@@ -40,8 +40,9 @@ website/innermost/
 ├── style.css
 ├── script.js
 └── assets/
-    ├── fonts/   Sistina (woff2, woff)
-    └── img/     hero, screenshot, characters, ornaments, icon
+    ├── fonts/        Sistina (woff2, woff)
+    ├── img/          hero, characters, ornaments, icon
+    └── screenshots/  in-game screenshots (screenshot1-4.jpg)
 ```
 
 ## Notes
